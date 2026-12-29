@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gom Ý · Thử một câu</title>
+<meta name="description" content="Gom Ý giúp ban cán sự lớp phân loại góp ý ẩn danh theo 5 chủ đề, duyệt và xuất kết quả ngay trên trình duyệt.">
+<link rel="stylesheet" href="/base.css"><script defer src="/model.js"></script><script defer src="/app.js"></script></head>
+<body data-mode="one"><header><div class="wrap nav"><div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="2" width="34" height="29" rx="10" fill="#3452ed"/><path d="M8 26v9l12-8" fill="#3452ed"/><path d="M10 12h16M10 19h10" stroke="white" stroke-width="3.4" stroke-linecap="round"/></svg>Gom Ý</div><nav><a href="/y-tuong/" aria-current="page">Thử một câu</a><a href="/" >Phân loại hàng loạt</a></nav><button class="flat explain" id="info"><i data-i="help"></i>Cách hoạt động</button></div></header>
+<main class="wrap">
+<div class="intro"><div><p class="eyebrow">ĐỘI NẾP &nbsp; / &nbsp; VÒNG 2B &nbsp; · &nbsp; BẢN Ý TƯỞNG</p>
+<h1>Một câu, <span>một chủ đề.</span></h1>
+<p>Thử nhập một góp ý để xem mô hình nhận ra chủ đề nào.</p></div><img src="/note.svg" alt=""></div>
+<div class="pair">
+<form class="card entry" id="form">
+<div class="row"><h2><label for="input">Góp ý của bạn</label></h2><button type="button" id="sample" class="flat"><i data-i="sample"></i>Dùng mẫu</button></div>
+<p class="sub">Một câu tối đa 500 ký tự. Dùng dữ liệu ẩn danh.</p>
+<div class="textbox"><textarea id="input" spellcheck="false" placeholder="Ví dụ: Máy chiếu bị mờ khi ngồi cuối lớp."></textarea>
+<div class="row compact"><span id="size"></span><button type="button" id="clear" class="flat muted"><i data-i="bin"></i>Xóa</button></div></div>
+<div role="alert" id="warn"></div>
+<div class="actions"><button type="submit" class="primary"><i data-i="sort"></i>Nhận diện chủ đề</button></div>
+</form>
+<section class="card summary"><div class="row"><h2>Kết quả nhận diện</h2></div>
+<div id="stats" aria-live="polite"></div></section></div>
+<div class="secure"><i data-i="lock"></i>Phân tích trên thiết bị. Tải lại trang sẽ xóa dữ liệu bạn nhập.</div>
+<section class="more"><div><h2>Có cả danh sách góp ý?</h2><p>Thử lọc theo nhóm và sửa từng nhãn trên phiên bản đầy đủ.</p></div><a href="/" class="btn">Mở bản Vòng 3</a></section>
+<footer><b>Gom Ý</b><span>Sản phẩm mô phỏng dự thi HUE APFU · Đội Nếp</span></footer>
+</main>
+<dialog id="help"><div class="row"><h2>Gom Ý hoạt động thế nào?</h2><button id="close">Đóng</button></div>
+<h3>Dữ liệu và mô hình</h3><p>Mô hình Naive Bayes học từ 80 câu do nhóm tự soạn, chia đều cho 5 chủ đề. Mỗi câu được bỏ dấu và tách thành tiếng đơn, cặp tiếng liền nhau. Mô hình cộng điểm dựa trên tần suất đã học.</p>
+<h3>Khi nào cần duyệt?</h3><p>Nếu hai nhóm dẫn đầu cách nhau dưới 0,75 điểm log hoặc thiếu tín hiệu phân biệt, câu được đưa vào mục Cần duyệt. Máy vẫn có thể đoán sai, nhất là câu nhiều ý. Hãy tách ý và kiểm tra từng nhãn.</p>
+<h3>Sử dụng kết quả</h3><p>Trong bản hàng loạt, chọn một nhóm để lọc, đổi chủ đề tại từng dòng và xuất CSV cho toàn bộ danh sách. Tệp có cả gợi ý ban đầu và nhãn sau duyệt. Thay đổi văn bản rồi phân loại lại sẽ tạo kết quả mới.</p>
+<h3>Quyền riêng tư</h3><p>Ứng dụng không lưu góp ý lên máy chủ. Một số email và số điện thoại được che ở kết quả. Hãy xóa tên người, mã sinh viên và mọi chi tiết nhận diện trước khi nhập. Đừng dùng kết quả để đánh giá cá nhân.</p></dialog>
+</body></html>
